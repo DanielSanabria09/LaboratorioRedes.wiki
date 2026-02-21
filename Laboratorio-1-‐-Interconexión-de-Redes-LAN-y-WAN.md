@@ -1,9 +1,9 @@
 # Información General
 ## Autores
 * Santiago Escobar
-* Daniel Sanabria
+* Daniel Sanabria  
 
-**Institución:** Universidad de La Sabana
+**Institución:** Universidad de La Sabana  
 
 **Profesor:** Juan Manuel Aranda Lopez
 
