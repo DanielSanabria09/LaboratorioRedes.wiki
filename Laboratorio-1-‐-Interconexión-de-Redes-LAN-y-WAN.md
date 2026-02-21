@@ -1,3 +1,11 @@
+# Información General
+## Autores
+* Santiago Escobar
+* Daniel Sanabria
+**Institución:** Universidad de La Sabana
+**Profesor:** Juan Manuel Aranda Lopez
+
+
 # Laboratorio 1: Interconexión de Redes LAN y WAN
 
 ## 1. Introducción
@@ -90,6 +98,11 @@ El direccionamiento IP de la red Disney+ fue configurado dentro del segmento 192
 El router empresarial fue configurado como puerta de enlace principal de la red, generalmente con la dirección 192.168.1.1. 
 
 Los servidores fueron configurados manualmente con direcciones IP estáticas dentro del mismo rango, asegurando que cada uno mantuviera una dirección fija para garantizar la disponibilidad constante de los servicios.
+
+Figura 3. Topologia implementada en Red Disney+
+
+<img width="896" height="530" alt="imagen_2026-02-21_103049483" src="https://github.com/user-attachments/assets/f88c5965-62fc-4b13-b45a-33cdf3533167" />
+
 
 ## 6. Red WAN – Simulación de Internet (CloudPT)
 La interconexión entre la red Casa Pérez y la red empresarial Disney+ se realizó mediante una red WAN simulada utilizando el dispositivo CloudPT en Cisco Packet Tracer.
